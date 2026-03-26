@@ -1,0 +1,17 @@
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+.ipynb_checkpoints/
+webscraping/
+# Chroma DB
+chroma_db/
+
+# OS files
+.DS_Store
